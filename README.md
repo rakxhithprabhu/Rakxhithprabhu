@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=rakx-prabhu&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p> 
 
-- 🌱 I’m currently learning **Full Stack Web Development**
+- 🌱 I’m currently learning **Full Stack Development**
 - 💬 Ask me about **Python**
 - 📫 How to reach me: **rakxprabhu@gmail.com**
 
