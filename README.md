@@ -7,11 +7,11 @@
 
 - 🌱 I’m currently learning **Full Stack Development**
 - 💬 Ask me about **Python**
-- 📫 How to reach me: **rakxprabhu@gmail.com**
+- 📫 How to reach me: **rakxshithprabhu@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://instagram.com/prabhu_rkx" target="_blank">
+  <a href="https://www.instagram.com/rakxhithprabhu/" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
   </a>
   <a href="https://x.com/rakx_prabhu" target="_blank">
